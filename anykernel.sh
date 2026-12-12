@@ -33,13 +33,13 @@ set_perm_recursive 0 0 750 750 $RAMDISK/init* $RAMDISK/sbin;
 BLOCK=/dev/block/platform/soc/1d84000.ufshc/by-name/boot;
 IS_SLOT_DEVICE=0;
 RAMDISK_COMPRESSION=auto;
-# PATCH_VBMETA_FLAG=auto;
+PATCH_VBMETA_FLAG=auto;
 
 # import functions/variables and setup patching - see for reference (DO NOT REMOVE)
 . tools/ak3-core.sh;
 
-# boot install
-dump_boot; # use split_boot to skip ramdisk unpack, e.g. for devices with init_boot ramdisk
+# init boot install & cmdline patching
+split_boot; [ -z "$(file_getprop /system/build.prop ro.build.version.oneui)" ] && patch_cmdline "android.is_aosp" "android.is_aosp=1";
 
-write_boot; # use flash_boot to skip ramdisk repack, e.g. for devices with init_boot ramdisk
+flash_generic dtbo; flash_boot;
 ## end boot install
