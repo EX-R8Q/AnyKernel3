@@ -6,7 +6,7 @@
 properties() { '
 kernel.string=OSS Kernel w BakaSU
 device.support=Samsung S20 FE (r8q)
-kernel.compiler=Neutron 24.0
+kernel.compiler=r563880c
 kernel.made=DP00XD
 message.word=
 do.devicecheck=1
