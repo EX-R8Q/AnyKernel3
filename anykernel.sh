@@ -4,9 +4,9 @@
 ### AnyKernel setup
 # global properties
 properties() { '
-kernel.string=OSS Kernel w BakaSU
+kernel.string=OSS w KSU
 device.support=Samsung S20 FE (r8q)
-kernel.compiler=
+kernel.compiler=Neutron 24
 kernel.made=DP00XD
 message.word=
 do.devicecheck=1
