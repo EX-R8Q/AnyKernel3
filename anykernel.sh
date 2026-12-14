@@ -5,7 +5,7 @@
 # global properties
 properties() { '
 kernel.string=OSS w KSU
-device.support=Samsung S20 FE (r8q)
+device.support=S20 FE (r8q)
 kernel.compiler=Neutron 24
 kernel.made=DP00XD
 message.word=
