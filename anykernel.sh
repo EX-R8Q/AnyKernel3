@@ -6,7 +6,7 @@
 properties() { '
 kernel.string=OSS Kernel w BakaSU
 device.support=Samsung S20 FE (r8q)
-kernel.compiler=r563880c
+kernel.compiler=
 kernel.made=DP00XD
 message.word=
 do.devicecheck=1
@@ -38,8 +38,5 @@ PATCH_VBMETA_FLAG=auto;
 # import functions/variables and setup patching - see for reference (DO NOT REMOVE)
 . tools/ak3-core.sh;
 
-# init boot install & cmdline patching
-split_boot; [ -z "$(file_getprop /system/build.prop ro.build.version.oneui)" ] && patch_cmdline "android.is_aosp" "android.is_aosp=1";
-
-flash_generic dtbo; flash_boot;
+split_boot; flash_generic dtbo; flash_boot;
 ## end boot install
