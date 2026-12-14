@@ -4,7 +4,7 @@
 ### AnyKernel setup
 # global properties
 properties() { '
-kernel.string=OSS w KSU
+kernel.string=OSS kernel
 device.support=S20 FE (r8q)
 kernel.compiler=Neutron 24
 kernel.made=DP00XD
