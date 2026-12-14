@@ -548,12 +548,13 @@ fi;
 
 KERNEL_STRING="$(file_getprop anykernel.sh kernel.string)";
 KERNEL_COMPILER="$(file_getprop anykernel.sh kernel.compiler)";
+DEVICE_SUPPORT="$(file_getprop anykernel.sh device.support)";
 KERNEL_MADE="$(file_getprop anykernel.sh kernel.made)";
 MESSAGE_WORD="$(file_getprop anykernel.sh message.word)";
 DEVICE_NAME="$(getprop ro.product.device)";
-ui_print "-- Kernel Name    : $KERNEL_STRING";
+ui_print "-- Kernel         : $KERNEL_STRING";
 ui_print "-- Compiler       : $KERNEL_COMPILER";
-ui_print "-- Device         : $DEVICE_NAME";
+ui_print "-- Device         : $DEVICE_SUPPORT";
 ui_print "-- Maintainer     : $KERNEL_MADE";
 ui_print "_________________________________________________" " ";
 if [ -f version ]; then
